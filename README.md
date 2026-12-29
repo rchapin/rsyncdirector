@@ -1,3 +1,9 @@
+> **Deprecated:** `rsyncdirector` is no longer maintained and has been replaced by a rewrite at
+> **https://github.com/rchapin/syncdirector**.
+>
+> Existing releases remain available on PyPI for reproducibility, but no further updates or
+> bugfixes are planned. Please migrate new deployments to `syncdirector`.
+
 # RsyncDirector
 
 Automate and coordinate the running of `rsync` jobs on multiple Linux hosts with a `cron` syntax schedule.
